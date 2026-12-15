@@ -2,12 +2,11 @@
 
 ![Cover](./assets/github-banner.png)
 
+</div>
 
 ### 👋 Welcome to my space~
 
 ![](https://komarev.com/ghpvc/?username=X-joint&color=blue)
-
-</div>
 
 ---
 
@@ -40,6 +39,7 @@ Kendall Square Capital is a quantitative hedge fund that focuses on the Chinese 
 [![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/uknow-who)
 [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/rl09/)
 [![小红书](https://img.shields.io/badge/-小红书-FF2442?style=flat&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/64c122470000000014039c63)
+[![知乎](https://img.shields.io/badge/知乎-0079FF?style=flat&logo=zhihu&logoColor=white)](https://www.zhihu.com/people/roy-41-70-71)
 [![Email](https://img.shields.io/badge/-Email-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:quant_recruitment@126.com)
 
 ---
